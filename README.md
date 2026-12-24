@@ -142,17 +142,6 @@ Blockchain-based solution focused on transparency and secure transactions — ex
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-
-<img src="https://streak-stats.demolab.com/?user=sanalemba991&theme=github-dark-blue&hide_border=true&ring=4F9CF9&fire=4F9CF9&currStreakLabel=4F9CF9&background=0D1117" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanalemba991&theme=react-dark&hide_border=true&bg_color=0D1117&color=4F9CF9&line=4F9CF9&point=ffffff" width="95%"/>
-
-</div>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
